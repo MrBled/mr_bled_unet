@@ -61,6 +61,16 @@ Skip connections add encoder feature maps to their spatially matched decoder sta
 
 ---
 
+## Sample Output
+
+> **Note:** These results are from a short training run on a small dataset — intended as a sanity check, not a production model.
+
+| Noisy input | Denoised output |
+|:-----------:|:---------------:|
+| ![noisy](images/noisy/07.png) | ![denoised](images/output/07.png) |
+
+---
+
 ## Other files
 
 **`inference.py`** — Loads weights from a `weights.csv` file (flattened in `(in, out, kH, kW)` order) into the model, then runs forward passes over all images in `images/noisy/` and writes results to `images/output/`. Includes a key-swap fix for `m_up1`/`m_up3` names that are inverted in the CSV relative to the model definition.
